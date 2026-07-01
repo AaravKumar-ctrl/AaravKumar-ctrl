@@ -8,12 +8,8 @@ What I'm Building With -----
 
 There are many more technologies that I am currently using, but these are the main ones I use daily when coding and debugging:
 
-The Core: C / C++
+The Languages: C / C++
 
 The Base: GitHub, and VS Code
 
-What I'm Focused On Right Now -----
-
-The Logic Side: Grinding through Data Structures & Algorithms (DSA) to get better at problem-solving.
-
-The Community Side: Learning how open-source works and trying to make my first meaningful contributions.
+Right now I am solving DSA problems and getting better every day.
